@@ -1,8 +1,8 @@
 ---
 title: Chat And Battle With Open LLMs
 emoji: 💬
-colorFrom: indigo
-colorTo: green
+colorFrom: yellow
+colorTo: yellow
 sdk: static
 pinned: false
 license: other
