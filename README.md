@@ -2,7 +2,7 @@
 title: Chat And Battle With Open LLMs
 emoji: 💬
 colorFrom: purple
-colorTo: purple
+colorTo: pink
 sdk: static
 pinned: false
 license: other
