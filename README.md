@@ -1,5 +1,5 @@
 ---
-title: Chat And Battle With Open LLMs
+title: Chatbot Arena
 emoji: 💬
 colorFrom: purple
 colorTo: pink
